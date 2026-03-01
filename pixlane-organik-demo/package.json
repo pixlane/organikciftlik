@@ -1,0 +1,19 @@
+{
+  "name": "pixlane-dogal-bahce-organik-demo",
+  "version": "1.0.0",
+  "description": "Pixlane.co için organik ürün satan müşteri referansı olarak kullanılabilecek tek sayfa demo web sitesi.",
+  "scripts": {
+    "start": "npx serve .",
+    "preview": "npx serve ."
+  },
+  "keywords": [
+    "pixlane",
+    "organik",
+    "referans",
+    "demo",
+    "landing-page"
+  ],
+  "author": "Pixlane.co",
+  "license": "MIT"
+}
+

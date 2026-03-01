@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Doğal Bahçe Organik | Çiftlikten Sofranıza</title>
+    <meta
+      name="description"
+      content="Doğal Bahçe Organik, yerel çiftçilerden taze ve sertifikalı organik ürünler sunar. Meyve, sebze, bakliyat, atıştırmalıklar ve daha fazlası."
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#hero" class="logo">
+          <span class="logo-mark">DB</span>
+          <span class="logo-text">
+            Doğal Bahçe
+            <span class="logo-sub">Organik</span>
+          </span>
+        </a>
+
+        <nav class="nav" id="mainNav">
+          <a href="#products">Ürünler</a>
+          <a href="#about">Hakkımızda</a>
+          <a href="#values">Değerlerimiz</a>
+          <a href="#testimonials">Yorumlar</a>
+          <a href="#contact">İletişim</a>
+          <a href="#cta" class="nav-cta">Abonelik Kutusu</a>
+        </nav>
+
+        <button class="nav-toggle" id="navToggle" aria-label="Menüyü Aç/Kapat">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section id="hero" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+          <div class="hero-left">
+            <p class="eyebrow">Çiftlikten Sofranıza</p>
+            <h1>
+              Taze, <span>sertifikalı organik</span> ürünler
+              kapınıza gelsin.
+            </h1>
+            <p class="hero-subtitle">
+              Kimyasal ilaçlara, raf ömrü uzatıcı katkılara ve aracı
+              zincirlerine veda edin. Doğal Bahçe Organik ile mevsiminde,
+              güvenilir ve izlenebilir gıdaya ulaşın.
+            </p>
+            <div class="hero-actions">
+              <a href="#products" class="btn btn-primary">Ürünleri Keşfet</a>
+              <a href="#cta" class="btn btn-ghost">Haftalık Kutuya Katıl</a>
+            </div>
+            <div class="hero-meta">
+              <div>
+                <strong>500+</strong>
+                <span>Mutlu abone</span>
+              </div>
+              <div>
+                <strong>24 saatte</strong>
+                <span>Hasattan teslimata</span>
+              </div>
+              <div>
+                <strong>0 katkı</strong>
+                <span>Koruyucu & renklendirici</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-right">
+            <div class="hero-card">
+              <div class="hero-badge">Yeni</div>
+              <img
+                src="https://images.pexels.com/photos/143133/pexels-photo-143133.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                alt="Organik sebze kasaları"
+                class="hero-image"
+              />
+              <div class="hero-card-body">
+                <h2>Haftalık Organik Kutu</h2>
+                <p>
+                  Mevsim sebze & meyve, taze otlar ve sürpriz lezzetler tek
+                  kutuda. Tercihlerinize göre özelleştirilir.
+                </p>
+                <ul class="hero-list">
+                  <li>Her hafta değişen içerik</li>
+                  <li>Glütensiz / vegan seçenekler</li>
+                  <li>İstanbul içi aynı gün teslimat</li>
+                </ul>
+                <button class="btn btn-full-width btn-primary">
+                  Aylık 1.490₺'den başlayan paketler
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PRODUCTS -->
+      <section id="products" class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2>Öne Çıkan Organik Ürünler</h2>
+            <p>
+              Tamamı
+              <strong>sertifikalı organik</strong> ve
+              <strong>yerel çiftçilerden</strong> seçilmiş ürünler.
+            </p>
+          </div>
+
+          <div class="filters">
+            <button class="filter-btn active" data-filter="all">
+              Tümü
+            </button>
+            <button class="filter-btn" data-filter="meyve">Meyve</button>
+            <button class="filter-btn" data-filter="sebze">Sebze</button>
+            <button class="filter-btn" data-filter="atistirmalik">
+              Atıştırmalık
+            </button>
+            <button class="filter-btn" data-filter="bakliyat">Bakliyat</button>
+          </div>
+
+          <div class="product-grid">
+            <article class="product-card" data-category="meyve">
+              <div class="product-tag">Mevsimlik</div>
+              <img
+                src="https://images.pexels.com/photos/235294/pexels-photo-235294.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                alt="Organik meyve sepeti"
+              />
+              <div class="product-body">
+                <h3>Organik Meyve Sepeti</h3>
+                <p class="product-description">
+                  Elma, armut, muz, portakal ve mevsime göre değişen 2 farklı
+                  meyve.
+                </p>
+                <div class="product-meta">
+                  <span>2–3 kişilik • Haftalık</span>
+                  <span class="product-price">349₺</span>
+                </div>
+                <button class="btn btn-secondary">Sepete Ekle (Demo)</button>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="sebze">
+              <div class="product-tag alt">En çok tercih edilen</div>
+              <img
+                src="https://images.pexels.com/photos/3952047/pexels-photo-3952047.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                alt="Yeşil sebzeler"
+              />
+              <div class="product-body">
+                <h3>Haftalık Yeşil Sebze Kutusu</h3>
+                <p class="product-description">
+                  Ispanak, pazı, roka, marul, taze soğan ve maydanoz ile dolu
+                  besleyici kutu.
+                </p>
+                <div class="product-meta">
+                  <span>4 kişilik • Haftalık</span>
+                  <span class="product-price">299₺</span>
+                </div>
+                <button class="btn btn-secondary">Sepete Ekle (Demo)</button>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="atistirmalik">
+              <img
+                src="https://images.pexels.com/photos/6408292/pexels-photo-6408292.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                alt="Kuruyemiş ve kuru meyveler"
+              />
+              <div class="product-body">
+                <h3>Atıştırmalık Kuru Meyve & Kuruyemiş</h3>
+                <p class="product-description">
+                  Kuru kayısı, hurma, incir, ceviz ve bademden oluşan enerji
+                  paketi.
+                </p>
+                <div class="product-meta">
+                  <span>Ofis & ara öğünler için</span>
+                  <span class="product-price">259₺</span>
+                </div>
+                <button class="btn btn-secondary">Sepete Ekle (Demo)</button>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="bakliyat">
+              <img
+                src="https://images.pexels.com/photos/4110258/pexels-photo-4110258.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                alt="Organik bakliyatlar"
+              />
+              <div class="product-body">
+                <h3>Organik Bakliyat Paketi</h3>
+                <p class="product-description">
+                  Nohut, yeşil mercimek, kırmızı mercimek ve bulgur içeren temel
+                  mutfak paketi.
+                </p>
+                <div class="product-meta">
+                  <span>4 x 750g paket</span>
+                  <span class="product-price">329₺</span>
+                </div>
+                <button class="btn btn-secondary">Sepete Ekle (Demo)</button>
+              </div>
+            </article>
+          </div>
+
+          <p class="section-note">
+            Bu sayfa bir <strong>demo e-ticaret tasarımıdır</strong>. Gerçek
+            ödeme ve sipariş fonksiyonları devre dışıdır. Referans amaçlı
+            hazırlanmıştır.
+          </p>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about" class="section section-alt">
+        <div class="container about-grid">
+          <div class="about-image-wrapper">
+            <img
+              src="https://images.pexels.com/photos/1443863/pexels-photo-1443863.jpeg?auto=compress&cs=tinysrgb&w=1200"
+              alt="Tarlada çalışan çiftçi"
+              class="about-image"
+            />
+            <div class="badge-card">
+              <span class="badge-label">2017'den beri</span>
+              <strong>Organik sertifikalı üretim</strong>
+            </div>
+          </div>
+          <div class="about-content">
+            <h2>Doğal Bahçe Organik Kimdir?</h2>
+            <p>
+              Doğal Bahçe Organik, 2017 yılında aile çiftliğinde başlayan bir
+              yolculuğun, bugün yüzlerce haneye ulaşan bir
+              <strong>organik gıda markasına</strong> dönüşmüş halidir.
+            </p>
+            <p>
+              Tüm ürünlerimiz, Tarım ve Orman Bakanlığı onaylı bağımsız
+              kuruluşlar tarafından
+              <strong>düzenli olarak denetlenir ve sertifikalandırılır</strong>.
+              Topraktan sofraya kadar geçen tüm süreç şeffaf bir şekilde
+              izlenebilir.
+            </p>
+            <ul class="check-list">
+              <li>%100 organik sertifikalı ürünler</li>
+              <li>Yerel ve küçük ölçekli üreticilerle iş birliği</li>
+              <li>Soğuk zincirle korunan taze ürünler</li>
+              <li>Plastik kullanımını minimuma indiren paketleme</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- VALUES -->
+      <section id="values" class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2>Neden Doğal Bahçe Organik?</h2>
+            <p>
+              Sadece sağlıklı gıda değil, aynı zamanda
+              <strong>sürdürülebilir bir yaşam biçimi</strong> sunuyoruz.
+            </p>
+          </div>
+
+          <div class="values-grid">
+            <article class="value-card">
+              <div class="value-icon">🌱</div>
+              <h3>Şeffaf Tedarik Zinciri</h3>
+              <p>
+                Hangi ürünü, hangi tarladan ve hangi üreticiden aldığınızı
+                görebilirsiniz. İzlenebilirlik raporları her siparişinizle
+                birlikte gelir.
+              </p>
+            </article>
+
+            <article class="value-card">
+              <div class="value-icon">🌍</div>
+              <h3>Sürdürülebilir Paketleme</h3>
+              <p>
+                Geri dönüştürülebilir ve kompostlanabilir ambalajlar
+                kullanıyoruz. Plastik kullanımını adım adım azaltıyoruz.
+              </p>
+            </article>
+
+            <article class="value-card">
+              <div class="value-icon">🤝</div>
+              <h3>Yerel Çiftçiye Destek</h3>
+              <p>
+                Aracıları ortadan kaldırarak, üreticinin emeğinin gerçek
+                karşılığını almasını sağlıyor, adil ticareti destekliyoruz.
+              </p>
+            </article>
+
+            <article class="value-card">
+              <div class="value-icon">⚡</div>
+              <h3>Hızlı ve Güvenli Teslimat</h3>
+              <p>
+                İstanbul içi aynı gün, diğer illere ise 24-48 saat içinde
+                soğuk zincirle teslimat sağlıyoruz.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- TESTIMONIALS -->
+      <section id="testimonials" class="section section-alt">
+        <div class="container">
+          <div class="section-header">
+            <h2>Müşteriler Ne Diyor?</h2>
+            <p>
+              Organik ürün kutularımızı düzenli kullanan abonelerimizin
+              deneyimleri.
+            </p>
+          </div>
+
+          <div class="testimonials-grid">
+            <article class="testimonial-card">
+              <p class="testimonial-text">
+                “Çocuklar doğduktan sonra mutfakta çok daha seçici olmaya
+                başladım. Doğal Bahçe sayesinde gözüm kapalı alışveriş
+                yapabiliyorum.”
+              </p>
+              <div class="testimonial-meta">
+                <div>
+                  <strong>Elif A.</strong>
+                  <span>2 yıldır haftalık abone</span>
+                </div>
+                <span class="badge-soft">5 ★</span>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <p class="testimonial-text">
+                “Ofisteki herkes öğle aralarında atıştırmalık kutusunu soruyor.
+                Taze, lezzetli ve gerçekten tok tutuyor.”
+              </p>
+              <div class="testimonial-meta">
+                <div>
+                  <strong>Mert K.</strong>
+                  <span>Kurumsal ofis abonesi</span>
+                </div>
+                <span class="badge-soft">5 ★</span>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <p class="testimonial-text">
+                “Glütensiz beslenmek zorunda olduğum için seçeneklerim çok
+                kısıtlıydı. Buradaki ürünlerle çeşitlilik kazanabildim.”
+              </p>
+              <div class="testimonial-meta">
+                <div>
+                  <strong>Deniz Y.</strong>
+                  <span>Vegan & glütensiz paket abonesi</span>
+                </div>
+                <span class="badge-soft">4.9 ★</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA / SUBSCRIPTION -->
+      <section id="cta" class="section cta-section">
+        <div class="container cta-inner">
+          <div class="cta-content">
+            <h2>Haftalık Organik Kutu Aboneliğine Katıl</h2>
+            <p>
+              3 dakikanızı ayırın, beslenme alışkanlıklarınıza en uygun kutuyu
+              birlikte oluşturalım. İlk ay
+              <strong>%15 indirim</strong> fırsatını kaçırmayın.
+            </p>
+            <ul class="check-list small">
+              <li>Sözleşmesiz abonelik, istediğiniz zaman iptal</li>
+              <li>Haftalık veya 15 günde bir teslimat seçeneği</li>
+              <li>Alerjen & içerik tercihlerinize göre özelleştirme</li>
+            </ul>
+          </div>
+          <form class="cta-form" id="subscriptionForm">
+            <div class="form-row">
+              <label for="name">Ad Soyad</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Adınızı ve soyadınızı yazın"
+                required
+              />
+            </div>
+            <div class="form-row">
+              <label for="email">E-posta</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="ornek@eposta.com"
+                required
+              />
+            </div>
+            <div class="form-row">
+              <label for="city">Şehir</label>
+              <input
+                type="text"
+                id="city"
+                name="city"
+                placeholder="İstanbul"
+              />
+            </div>
+            <div class="form-row">
+              <label for="preference">Tercih</label>
+              <select id="preference" name="preference">
+                <option value="standard">Standart Kutu</option>
+                <option value="family">Aile Paketi</option>
+                <option value="vegan">Vegan Kutu</option>
+                <option value="glutensiz">Glütensiz Kutu</option>
+              </select>
+            </div>
+            <div class="form-row checkbox-row">
+              <label class="checkbox">
+                <input type="checkbox" id="kvkk" required />
+                <span
+                  >Kişisel verilerimin KVKK kapsamında işlenmesini kabul
+                  ediyorum.</span
+                >
+              </label>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full-width">
+              Ön Başvuru Gönder (Demo)
+            </button>
+            <p class="form-note">
+              Bu form yalnızca <strong>tanıtım amaçlıdır</strong>. Gerçek bir
+              sipariş oluşturmaz.
+            </p>
+            <p class="form-success" id="formSuccess" hidden>
+              Teşekkürler! Başvurunuz alındı (demo). En kısa sürede size
+              dönüş yapılacaktır.
+            </p>
+          </form>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" class="section section-alt">
+        <div class="container contact-grid">
+          <div>
+            <h2>İletişime Geçin</h2>
+            <p>
+              Bayilik, kurumsal iş birlikleri ve toplu siparişler için bizimle
+              iletişime geçebilirsiniz.
+            </p>
+            <ul class="contact-list">
+              <li>
+                <span>Adres</span>
+                <strong>Doğal Bahçe Organik Çiftlik, Silivri / İstanbul</strong>
+              </li>
+              <li>
+                <span>E-posta</span>
+                <a href="mailto:info@dogalbahceorganik.com"
+                  >info@dogalbahceorganik.com</a
+                >
+              </li>
+              <li>
+                <span>Telefon</span>
+                <a href="tel:+905551112233">+90 (555) 111 22 33</a>
+              </li>
+            </ul>
+          </div>
+          <div class="contact-card">
+            <h3>Kurumsal Çözüm Ortağınız</h3>
+            <p>
+              Doğal Bahçe Organik'in
+              <strong>web tasarım ve geliştirme altyapısı</strong>,
+              <strong>Pixlane.co</strong> tarafından hazırlanmıştır.
+            </p>
+            <p>
+              Marka kimliğinize uygun, hızlı açılan ve dönüşüm odaklı
+              <strong>e-ticaret ve tanıtım siteleri</strong> için bizimle
+              çalışabilirsiniz.
+            </p>
+            <ul class="check-list small">
+              <li>Mobil uyumlu modern tasarım</li>
+              <li>SEO dostu altyapı</li>
+              <li>Kolay yönetilebilir içerik yapısı</li>
+            </ul>
+            <a
+              href="https://pixlane.co"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-ghost btn-full-width"
+            >
+              Pixlane.co ile İletişime Geç
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>
+          ©
+          <span id="year"></span>
+          Doğal Bahçe Organik. Tüm hakları saklıdır.
+        </p>
+        <p class="footer-credit">
+          Tasarım & geliştirme
+          <a href="https://pixlane.co" target="_blank" rel="noopener noreferrer"
+            >Pixlane.co</a
+          >
+          tarafından yapılmıştır. (Demo referans çalışması)
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
